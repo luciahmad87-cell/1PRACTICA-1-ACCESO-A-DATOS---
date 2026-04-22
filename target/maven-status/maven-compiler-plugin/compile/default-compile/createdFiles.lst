@@ -1,0 +1,7 @@
+repo\PeliculaCsvRepository.class
+com\mycompany\practica1\Practica1.class
+repo\PeliculaJsonRepository.class
+repo\PeliculaJsonRepository$1.class
+repo\PeliculaXmlRepository.class
+model\Pelicula.class
+util\AppPaths.class
